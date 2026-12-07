@@ -1,12 +1,3 @@
-<h1 align="center">Hi 👋, I'm Ardhiffa Mada Perdana</h1>
-
-<h3 align="center">
-  Full-Stack Web Developer building scalable web applications & enterprise systems.
-</h3>
-
-<p align="center">
-  I build production-ready applications, business systems, and digital platforms with a focus on performance, scalability, and clean architecture.
-</p>
 <!-- Animated Glitch / Modern Banner -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=160&section=header&text=ARDHIFFA%20MADA%20PERDANA&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=45&desc=Full-Stack%20Developer%20%E2%80%A2%20Founder%20%40%20LogiCraft%20ID&descAlignY=70&descSize=16" width="100%"/>
